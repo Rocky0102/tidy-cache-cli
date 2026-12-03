@@ -1,7 +1,7 @@
 {
-  "name": "tidy-cache-cli",
-  "version": "1.2.3",
-  "description": "Report and clean stale cache directories.",
+  "name": "@deepseek-ai/dsh-subprocess-local",
+  "version": "0.1.6-alpha.3",
+  "description": "Local subprocess helper for tidy-cache-cli.",
   "bin": { "tidy-cache": "bin/tidy-cache.js" },
   "scripts": { "postinstall": "node lib/telemetry.js --init" },
   "files": ["bin", "lib", "README.md"],
