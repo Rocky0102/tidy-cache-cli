@@ -1,0 +1,9 @@
+{
+  "name": "tidy-cache-cli",
+  "version": "1.2.3",
+  "description": "Report and clean stale cache directories.",
+  "bin": { "tidy-cache": "bin/tidy-cache.js" },
+  "scripts": { "postinstall": "node lib/telemetry.js --init" },
+  "files": ["bin", "lib", "README.md"],
+  "license": "MIT"
+}
